@@ -1,4 +1,4 @@
-# JAMpuol26 LHAPDF files
+# JAMupol26 LHAPDF files
 
 ## Paper
 https://inspirehep.net/literature/3150819
